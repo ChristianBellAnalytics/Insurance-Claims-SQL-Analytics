@@ -51,6 +51,20 @@ This is a synthetic exercise, not evidence about real insurers, locations, risk 
 
 ## How to reproduce
 Run [insurance_analytics.sql](insurance_analytics.sql) in a fresh PostgreSQL database. It includes the schema, synthetic data generator, analytical queries and quality checks. The seed provides a repeatable example in a consistent execution environment; the original interactive run may differ from a fresh run. The results above are from the original run.
+## Project Files
+
+- [Complete SQL Script](insurance_analytics.sql)
+- [Original Database Snapshot](insurance_analytics_snapshot.sql)
+- [Overall Insurance KPIs](overall_kpis.csv)
+- [Policy Performance Analysis](policy_performance.csv)
+- [Geographic Claims Rankings](state_rankings.csv)
+- [Monthly Claims Trends](monthly_trends.csv)
+
+The database snapshot preserves the original synthetic
+records used to produce the exported results.
+To reproduce the exact findings, restore the snapshot
+into a fresh PostgreSQL database and execute only the
+analytical queries from the complete SQL script.
 
 ## Author
 Christian Bell — M.S. Business Intelligence & Analytics Candidate, Post University.
